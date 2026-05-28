@@ -1,0 +1,34 @@
+
+# FILE: app.py
+
+
+import joblib
+import numpy as np
+
+# Load trained model
+model = joblib.load("student_grade_model.pkl")
+
+print("\n===== Student Performance Prediction System =====\n")
+
+# User input
+study_time = float(input("Enter Study Time (hours/day): "))
+previous_grade = float(input("Enter Previous Grade: "))
+absences = int(input("Enter Number of Absences: "))
+attendance = float(input("Enter Attendance Percentage: "))
+assignment_score = float(input("Enter Assignment Score: "))
+
+# Prepare input data
+input_data = np.array([
+    [
+        study_time,
+        previous_grade,
+        absences,
+        attendance,
+        assignment_score
+    ]
+])
+
+# Predict final grade
+prediction = model.predict(input_data)
+
+print("\nPredicted Final Grade:", round(prediction[0], 2))

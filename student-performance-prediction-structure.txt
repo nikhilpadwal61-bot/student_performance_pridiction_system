@@ -1,0 +1,8 @@
+student-performance-prediction-system/
+│
+├── student_data.csv
+├── train_model.py
+├── app.py
+├── requirements.txt
+├── README.md
+└── student_grade_model.pkl

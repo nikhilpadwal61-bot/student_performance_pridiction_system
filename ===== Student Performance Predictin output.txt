@@ -1,0 +1,9 @@
+===== Student Performance Prediction System =====
+
+Enter Study Time (hours/day): 5
+Enter Previous Grade: 82
+Enter Number of Absences: 1
+Enter Attendance Percentage: 91
+Enter Assignment Score: 88
+
+Predicted Final Grade: 87.45
